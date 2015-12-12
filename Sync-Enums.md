@@ -1,5 +1,5 @@
 On each startup we need to sync enums with database:
-* fetch all enums
+* fetch all enums market with `@Support`
 * for each find related table
 * insert/update values
 
