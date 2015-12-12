@@ -1,0 +1,1 @@
+1. All database scripts should be incremental. Database should be fully created on the new (secondary) node.
