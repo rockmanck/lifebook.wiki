@@ -1,5 +1,5 @@
 On each startup we need to sync enums with database:
-* fetch all enums market with `@Support`
+* fetch all enums market with `@Support` (annotation's value is table name)
 * for each find related table
 * insert/update values
 
